@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="km">
+<head>
+<meta charset="utf-8">
+<title>ហាងអនឡាញ</title>
+<meta name="claude:search" content="គេហទំព័រហាងអនឡាញសាមញ្ញ។ អតិថិជនជ្រើសទំនិញ ដាក់ក្នុងកន្ត្រក ហើយស្កេន QR របស់អ្នកលក់ (Bakong, ABA, ACLEDA) ដើម្បីទូទាត់។ អ្នកលក់អាចបន្ថែមទំនិញ និងបញ្ចូលរូប QR ខ្លួនឯង។ ស្រដៀងហាងលើ Telegram ឬ Facebook។">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#f6f7f4;--sf:#fff;--ink:#16202a;--mut:#667380;--ln:#dde2e0;--ac:#0f6b5c;--acx:#fff;--hot:#d6283b;--tile:#e7efe9;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10171c;--sf:#18222a;--ink:#eef2f1;--mut:#97a5ad;--ln:#2a3741;--ac:#3fbfa6;--acx:#06201b;--hot:#ff6b7a;--tile:#1f2e33;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10171c;--sf:#18222a;--ink:#eef2f1;--mut:#97a5ad;--ln:#2a3741;--ac:#3fbfa6;--acx:#06201b;--hot:#ff6b7a;--tile:#1f2e33;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Kantumruy Pro","Noto Sans Khmer","Khmer OS",system-ui,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--ln);background:var(--sf);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+h1{font-size:20px;margin:0}h2{font-size:18px;margin:0 0 10px}
+.btn{border:1px solid var(--ln);background:var(--sf);border-radius:8px;padding:8px 14px;cursor:pointer}
+.btn.p{background:var(--ac);color:var(--acx);border-color:var(--ac);font-weight:700}
+.btn.d{color:var(--hot)}.btn:focus-visible,input:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+main{max-width:980px;margin:0 auto;padding:18px 18px 110px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.ph{aspect-ratio:1;background:var(--tile);display:grid;place-items:center;font-size:44px;color:var(--ac);font-weight:700}
+.ph img{width:100%;height:100%;object-fit:cover}
+.cb{padding:10px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.nm{font-weight:500;line-height:1.4}.pr{font-weight:700;color:var(--ac)}
+.cb .btn{margin-top:auto}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:12px 18px calc(12px + env(safe-area-inset-bottom,0px));background:var(--sf);border-top:1px solid var(--ln);display:flex;justify-content:space-between;align-items:center;gap:10px;z-index:6}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center;z-index:20}
+.sheet{background:var(--sf);width:100%;max-width:520px;max-height:92vh;overflow:auto;border-radius:14px 14px 0 0;padding:20px}
+@media(min-width:600px){.ov{align-items:center}.sheet{border-radius:14px}}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--ln)}
+.q{display:flex;align-items:center;gap:8px}.q button{width:30px;height:30px;border-radius:50%;border:1px solid var(--ln);background:var(--sf);cursor:pointer}
+label{display:block;margin:10px 0 4px;color:var(--mut);font-size:14px}
+input,select,textarea{width:100%;padding:9px 11px;border:1px solid var(--ln);border-radius:8px;background:var(--bg)}
+.qr{image-rendering:pixelated;display:block;margin:12px auto;width:min(280px,100%);border-radius:10px;border:1px solid var(--ln);background:#fff}
+.tot{font-size:26px;font-weight:700;text-align:center;color:var(--ac)}
+.note{background:var(--tile);border-radius:8px;padding:10px 12px;font-size:14px;color:var(--mut);margin:10px 0}
+.err{color:var(--hot);font-size:14px;min-height:20px}
+.admin section{background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:16px;margin-bottom:16px}
+.ac2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.thumb{width:44px;height:44px;border-radius:6px;object-fit:cover;background:var(--tile)}
+pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--ln);border-radius:8px;padding:10px;font:inherit;font-size:14px}
+#t{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:20px;z-index:30;display:none}
+.inv{border:1px solid var(--ln);border-radius:8px;padding:14px;margin:10px 0;background:var(--sf);font-size:14px;line-height:1.6}.inv h3{margin:0 0 2px;font-size:17px}.inv table{width:100%;border-collapse:collapse;margin:8px 0}.inv th,.inv td{padding:5px 4px;border-bottom:1px solid var(--ln);text-align:left}.inv .r{text-align:right}.inv .gt{font-weight:700;font-size:16px}
+@media print{body{background:#fff}body>*:not(#ov){display:none!important}.ov{position:static;background:none;display:block}.sheet{max-width:none;max-height:none;overflow:visible;padding:0;border-radius:0;background:#fff;color:#000}.noprint{display:none!important}.inv{border:0;color:#000;background:#fff}.inv th,.inv td{border-color:#999}}
+</style>
+</head>
+<body>
+<header><h1 id="sn"></h1><div class="q"><button class="btn" id="cu"></button><button class="btn" id="ab">អ្នកលក់</button></div></header>
+<main id="app"></main>
+<div id="t" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jsQR/1.4.0/jsQR.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+var $=function(s){return document.querySelector(s)};
+var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+var DEF={shop:{name:"ហាងរបស់ខ្ញុំ",tg:"",cur:"$",pin:"1234",qr:""},
+products:[{id:1,name:"កាហ្វេកំពង់ចាម ១គីឡូ",price:12,img:""},{id:2,name:"ក្រមាកាត់ដេរដៃ",price:6.5,img:""},{id:3,name:"ទឹកឃ្មុំព្រៃ ៥០០មល",price:9,img:""},{id:4,name:"ម្រេចកំពត ២០០ក្រាម",price:5,img:""}],orders:[]};
+var S;try{S=JSON.parse(localStorage.getItem("shop-v1"))}catch(e){}
+if(!S||!S.shop)S=JSON.parse(JSON.stringify(DEF));
+var cart={},admin=false,authed=false,me=null,shipIdx=0,proof=null,disp=null;
+function save(){try{localStorage.setItem("shop-v1",JSON.stringify(S))}catch(e){toast("រក្សាទុកមិនបាន (រូបធំពេក ឬទីផ្ទុកពេញ)")}}
+function fmtC(n,c){return c==="៛"?Math.round(n).toLocaleString("en-US")+" ៛":"$"+Number(n).toFixed(2)}
+function conv(n,f,t){var r=Number(S.shop.rate)||4100;return f===t?n:(f==="$"?n*r:n/r)}
+function money(n){var b=S.shop.cur,d=(!admin&&disp)||b;return fmtC(conv(n,b,d),d)}
+function other(n){var b=S.shop.cur,d=(!admin&&disp)||b,o=d==="$"?"៛":"$";return fmtC(conv(n,b,o),o)}
+function toast(m){var t=$("#t");t.textContent=m;t.style.display="block";clearTimeout(toast.h);toast.h=setTimeout(function(){t.style.display="none"},2600)}
+function total(){var s=0,c=0;S.products.forEach(function(p){if(cart[p.id]){s+=p.price*cart[p.id];c+=cart[p.id]}});return{s:s,c:c}}
+function resize(file,max,type,cb){var r=new FileReader();r.onload=function(){var i=new Image();i.onload=function(){var k=Math.min(1,max/Math.max(i.width,i.height)),c=document.createElement("canvas");c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(i,0,0,c.width,c.height);cb(c.toDataURL(type,.82))};i.onerror=function(){toast("ឯកសារនេះមិនមែនជារូបភាព")};i.src=r.result};r.readAsDataURL(file)}
+
+function render(){$("#sn").textContent=S.shop.name;$("#cu").hidden=admin;$("#cu").textContent=(disp||S.shop.cur)==="$"?"ប្តូរជា ៛":"ប្តូរជា $";$("#ab").textContent=admin?"ត្រឡប់ទៅហាង":"អ្នកលក់";document.title=S.shop.name;admin?renderAdmin():renderShop()}
+var q0="",cat="",imgQ=null,fcache={};
+function cats(){var m={};S.products.forEach(function(p){var c=(p.cat||"").trim();if(c)m[c]=1});return Object.keys(m).sort()}
+function visible(){var s=q0.trim().toLowerCase();
+ var l=S.products.filter(function(p){return(!cat||(p.cat||"")===cat)&&(!s||p.name.toLowerCase().indexOf(s)>=0||(p.cat||"").toLowerCase().indexOf(s)>=0)});
+ if(imgQ)l=l.filter(function(p){return imgQ.s[p.id]!=null}).sort(function(a,b){return imgQ.s[b.id]-imgQ.s[a.id]});
+ return l}
+function toolbar(){var cs=cats();
+ var h='<div class="tb"><input id="sq" type="search" placeholder="ស្វែងរកទំនិញតាមឈ្មោះ..." aria-label="ស្វែងរកទំនិញ" value="'+esc(q0)+'"><label class="btn" for="si" style="display:inline-block;margin:0;color:var(--ink);cursor:pointer;white-space:nowrap">ស្វែងរកតាមរូបភាព</label><input id="si" type="file" accept="image/*" hidden></div>';
+ if(cs.length)h+='<div class="chips"><button class="chip'+(cat?'':' on')+'" data-cat="">ទាំងអស់</button>'+cs.map(function(c){return '<button class="chip'+(cat===c?' on':'')+'" data-cat="'+esc(c)+'">'+esc(c)+'</button>'}).join("")+'</div>';
+ if(imgQ)h+='<div class="note" style="display:flex;align-items:center;gap:10px"><img class="thumb" alt="" src="'+imgQ.url+'"><span style="flex:1">ទំនិញស្រដៀងនឹងរូបដែលអ្នកបានជ្រើស (ប្រៀបធៀបតាមពណ៌ និងសណ្ឋានរួម)</span><button class="btn" id="ci">សម្អាត</button></div>';
+ return h}
+function card(p){var q=cart[p.id]||0;
+ return '<div class="card"><div class="ph">'+(imgQ&&imgQ.s[p.id]!=null?'<span class="bd">'+Math.round(imgQ.s[p.id]*100)+'%</span>':'')+(p.img?'<img alt="'+esc(p.name)+'" src="'+p.img+'">':esc(p.name.charAt(0)))+'</div><div class="cb"><div class="nm">'+esc(p.name)+'</div><div class="pr">'+money(p.price)+'</div>'+
+ (q?'<div class="q"><button data-m="'+p.id+'" aria-label="ដក">−</button><b>'+q+'</b><button data-a="'+p.id+'" aria-label="បន្ថែម">+</button></div>':'<button class="btn p" data-a="'+p.id+'">ដាក់ក្នុងកន្ត្រក</button>')+'</div></div>'}
+function paint(){var list=visible();
+ $("#gl").innerHTML=list.length?'<div class="grid">'+list.map(card).join("")+'</div>':'<p>'+(S.products.length?"រកមិនឃើញទំនិញដែលត្រូវនឹងការស្វែងរកទេ។":"ហាងនេះមិនទាន់មានទំនិញទេ។")+'</p>';
+ var t=total();$("#bar").innerHTML=t.c?'<div class="bar"><div><b>'+t.c+' ទំនិញ</b><br><span class="pr">'+money(t.s)+'</span></div><button class="btn p" id="oc">មើលកន្ត្រក</button></div>':''}
+function feat(src){return new Promise(function(res){var i=new Image();i.onload=function(){try{
+ var c=document.createElement("canvas");c.width=c.height=32;var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,32,32);x.drawImage(i,0,0,32,32);
+ var d=x.getImageData(0,0,32,32).data,h=new Array(64).fill(0),g=new Array(48).fill(0),k,j;
+ for(k=0;k<1024;k++){var r=d[k*4],gg=d[k*4+1],b=d[k*4+2];h[(r>>6)*16+(gg>>6)*4+(b>>6)]++;var cell=((k>>5)>>3)*4+((k&31)>>3);g[cell*3]+=r;g[cell*3+1]+=gg;g[cell*3+2]+=b}
+ for(j=0;j<64;j++)h[j]/=1024;for(j=0;j<48;j++)g[j]/=(64*255);res({h:h,g:g})}catch(e){res(null)}};i.onerror=function(){res(null)};i.src=src})}
+function sim(a,b){var hi=0,gd=0,j;for(j=0;j<64;j++)hi+=Math.min(a.h[j],b.h[j]);for(j=0;j<48;j++)gd+=Math.abs(a.g[j]-b.g[j]);gd/=48;return Math.max(0,.6*hi+.4*(1-gd))}
+function imageSearch(f){
+ var wi=S.products.filter(function(p){return p.img});
+ if(!wi.length){toast("ទំនិញមិនទាន់មានរូបភាពសម្រាប់ប្រៀបធៀបទេ");return}
+ toast("កំពុងវិភាគរូបភាព...");
+ resize(f,200,"image/jpeg",function(d){feat(d).then(function(qf){
+  if(!qf){toast("មិនអាចអានរូបភាពបានទេ");return}
+  Promise.all(wi.map(function(p){var key=p.id+":"+p.img.length;return fcache[key]?Promise.resolve(fcache[key]):feat(p.img).then(function(v){fcache[key]=v;return v})})).then(function(fs){
+   var s={};wi.forEach(function(p,i){if(fs[i])s[p.id]=sim(qf,fs[i])});
+   imgQ={url:d,s:s};q0="";cat="";render()})})})}
+function renderShop(){
+ $("#app").innerHTML=toolbar()+'<div id="gl"></div><div id="bar"></div>';paint();
+ var sq=$("#sq");sq.oninput=function(e){if(e.isComposing)return;q0=sq.value;paint()};
+ sq.addEventListener("compositionend",function(){q0=sq.value;paint()});
+ $("#si").onchange=function(e){var f=e.target.files[0];if(f)imageSearch(f)};
+ $("#app").onclick=function(e){var b=e.target.closest("button");if(!b)return;
+  if(b.dataset.cat!=null){cat=b.dataset.cat;render()}
+  else if(b.id==="ci"){imgQ=null;render()}
+  else if(b.dataset.a){cart[b.dataset.a]=(cart[b.dataset.a]||0)+1;render()}
+  else if(b.dataset.m){cart[b.dataset.m]--;if(cart[b.dataset.m]<=0)delete cart[b.dataset.m];render()}
+  else if(b.id==="oc")openCart()}
+}
+function modal(html){var o=$("#ov");if(!o){o=document.createElement("div");o.id="ov";o.className="ov";document.body.appendChild(o);o.addEventListener("click",function(e){if(e.target===o)closeM()})}o.innerHTML='<div class="sheet" role="dialog" aria-modal="true">'+html+'</div>';return o}
+function closeM(){var o=$("#ov");if(o)o.remove()}
+function openCart(){
+ var t=total();if(!t.c){closeM();render();return}
+ var h='<h2>កន្ត្រករបស់អ្នក</h2>';
+ S.products.forEach(function(p){var q=cart[p.id];if(q)h+='<div class="row"><div>'+esc(p.name)+'<br><small>'+money(p.price)+' × '+q+'</small></div><div class="q"><button data-m="'+p.id+'" aria-label="ដក">−</button><b>'+q+'</b><button data-a="'+p.id+'" aria-label="បន្ថែម">+</button></div></div>'});
+ h+='<p class="tot">'+money(t.s)+'</p><div class="ac2"><button class="btn" id="cx">បន្តទិញ</button><button class="btn p" id="go">ទូទាត់</button></div>';
+ var o=modal(h);
+ o.onclick=function(e){var b=e.target.closest("button");if(e.target===o){closeM();render();return}if(!b)return;
+  if(b.dataset.a)cart[b.dataset.a]++;else if(b.dataset.m){cart[b.dataset.m]--;if(cart[b.dataset.m]<=0)delete cart[b.dataset.m]}
+  else if(b.id==="cx"){closeM();render();return}else if(b.id==="go"){proof=null;checkout();return}
+  openCart()}
+}
+function checkout(){
+ var pv={n:($("#cn")||{}).value||"",p:($("#cp")||{}).value||"",a:($("#ca")||{}).value||""};
+ var t=total(),sh=shipInfo(t.s),G=t.s+sh.fee,dq=dynQR(G),dr={id:"ព្រាង",draft:1,cur:S.shop.cur,total:G,items:cartItems().concat(sh.item?[sh.item]:[])};
+ var h='<h2>ទូទាត់ប្រាក់</h2>'+shipSel(t.s)+invoiceHtml(dr)+'<div class="tot">'+money(G)+'</div><p style="text-align:center;margin:0;color:var(--mut)">≈ '+other(G)+'</p>'+
+ (dq?'<img class="qr" alt="QR ទូទាត់ជាមួយចំនួនទឹកប្រាក់" src="'+dq.url+'"><div class="note">QR នេះមានចំនួនទឹកប្រាក់ <b>'+dq.label+'</b> រួចស្រេច។ ស្កេនដោយកម្មវិធីធនាគារ (Bakong, ABA, ACLEDA...) ហើយបញ្ជាក់ការទូទាត់ ដោយមិនចាំបាច់វាយលេខ។ សូមពិនិត្យថាចំនួនក្នុងកម្មវិធីត្រូវនឹងចំនួនសរុប។</div>':S.shop.qr?'<img class="qr" alt="QR របស់អ្នកលក់" src="'+S.shop.qr+'"><div class="note">បើកកម្មវិធីធនាគារ (Bakong, ABA, ACLEDA...) ស្កេន QR នេះ ហើយបញ្ចូលចំនួនទឹកប្រាក់ <b>'+money(G)+'</b> ឱ្យត្រូវ។</div>':'<div class="note">អ្នកលក់មិនទាន់បញ្ចូល QR ទេ។ សូមទាក់ទងអ្នកលក់ដើម្បីសួរវិធីទូទាត់។</div>')+
+ '<button class="btn" id="im" style="width:100%;margin-top:6px">រូបវិក្កយប័ណ្ណ + QR (សម្រាប់រក្សាទុក)</button><label for="cn">ឈ្មោះ</label><input id="cn" autocomplete="name"><label for="cp">លេខទូរស័ព្ទ</label><input id="cp" inputmode="tel" autocomplete="tel"><label for="ca">អាសយដ្ឋានដឹកជញ្ជូន</label><input id="ca" autocomplete="street-address"><label for="cf">ភ្ជាប់រូបថតអេក្រង់ការទូទាត់ (ចាំបាច់)</label><input id="cf" type="file" accept="image/*"><div id="pf"></div><div class="err" id="er"></div>'+
+ '<div class="ac2"><button class="btn" id="bk">ត្រឡប់ក្រោយ</button><button class="btn p" id="pd" disabled>ខ្ញុំបានទូទាត់រួច</button></div>';
+ var o=modal(h);
+ $("#bk").onclick=openCart;$("#im").onclick=function(){showImg(dr,true)};
+ $("#cn").value=pv.n;$("#cp").value=pv.p;$("#ca").value=pv.a;
+ var sp=$("#sp");if(sp)sp.onchange=function(){shipIdx=+sp.value;checkout()};
+ var pfShow=function(){if(proof){$("#pf").innerHTML='<img class="thumb" style="width:72px;height:72px;margin-top:6px" alt="រូបភ្ជាប់" src="'+proof+'">';$("#pd").disabled=false}};pfShow();
+ $("#cf").onchange=function(e){var f=e.target.files[0];if(f)resize(f,800,"image/jpeg",function(d){proof=d;pfShow()})};
+ $("#pd").onclick=function(){
+  var n=$("#cn").value.trim(),p=$("#cp").value.trim(),a=$("#ca").value.trim();
+  if(!n||!p||!a){$("#er").textContent="សូមបំពេញឈ្មោះ លេខទូរស័ព្ទ និងអាសយដ្ឋាន។";return}
+  if(!proof){$("#er").textContent="សូមភ្ជាប់រូបថតអេក្រង់ការទូទាត់ជាមុនសិន។";return}var items=dr.items;
+  var id="A"+String(Date.now()).slice(-6);
+  var ord={id:id,at:new Date().toLocaleString("en-GB"),name:n,tel:p,addr:a,items:items,total:G,cur:S.shop.cur,proof:proof};
+  S.orders.unshift(ord);save();cart={};proof=null;done(ord)}
+}
+function orderText(o){
+ var L=["ការបញ្ជាទិញ #"+o.id,"ឈ្មោះ៖ "+o.name,"ទូរស័ព្ទ៖ "+o.tel,"អាសយដ្ឋាន៖ "+o.addr,""];
+ o.items.forEach(function(i){L.push("- "+i.n+" × "+i.q)});
+ L.push("","សរុប៖ "+money(o.total),"ទូទាត់តាម QR រួចរាល់ (សូមភ្ជាប់រូបថតអេក្រង់ការទូទាត់)");return L.join("\n")}
+function done(o){
+ var txt=orderText(o),tg=S.shop.tg.replace(/^@/,"").trim();
+ var h='<h2 class="noprint">អរគុណសម្រាប់ការបញ្ជាទិញ</h2><p class="noprint">សូមផ្ញើវិក្កយប័ណ្ណ ព្រមទាំងរូបថតអេក្រង់ការទូទាត់ទៅអ្នកលក់ ដើម្បីបញ្ជាក់ការទូទាត់។</p>'+invoiceHtml(o)+'<div class="ac2 noprint">'+
+ '<button class="btn" id="cp2">ចម្លងសារ</button>'+(tg?'<a class="btn p" style="text-align:center;text-decoration:none" target="_blank" rel="noopener" href="https://t.me/'+encodeURIComponent(tg)+'?text='+encodeURIComponent(txt)+'">ផ្ញើតាម Telegram</a>':'<button class="btn p" id="ok">បិទ</button>')+'</div>'+(tg?'<p style="text-align:center"><button class="btn" id="ok">បិទ</button></p>':'')+'<div class="ac2 noprint" id="ex" style="margin-top:10px"></div>';
+ modal(h);addActions($("#ex"),o);
+ $("#cp2").onclick=function(){try{navigator.clipboard.writeText(txt).then(function(){toast("បានចម្លង")},function(){toast("ចម្លងមិនបាន សូមជ្រើសអត្ថបទដោយដៃ")})}catch(e){toast("ចម្លងមិនបាន សូមជ្រើសអត្ថបទដោយដៃ")}};
+ $("#ok").onclick=function(){closeM();render()}
+}
+
+/* ---------- KHQR ជាមួយចំនួនទឹកប្រាក់ស្វ័យប្រវត្តិ ---------- */
+function crc16(s){var b=new TextEncoder().encode(s),c=0xFFFF;for(var i=0;i<b.length;i++){c^=b[i]<<8;for(var j=0;j<8;j++)c=(c&0x8000)?((c<<1)^0x1021):(c<<1);c&=0xFFFF}return c.toString(16).toUpperCase().padStart(4,"0")}
+function tlv(s){var r=[],i=0;while(i+4<=s.length){var t=s.substr(i,2),ls=s.substr(i+2,2),l=parseInt(ls,10);if(isNaN(l)||i+4+l>s.length)return null;r.push([t,s.substr(i+4,l),ls]);i+=4+l}return i===s.length&&r.length?r:null}
+function dynQR(total){
+ try{var e=(S.shop.emv||"").trim();if(!e||typeof qrcode==="undefined")return null;
+  var f=tlv(e);if(!f)return null;
+  var rate=Number(S.shop.rate)||4100,c0="";f.forEach(function(x){if(x[0]==="53")c0=x[1]});
+  var usd=S.shop.cur==="$"?total:total/rate,khr=S.shop.cur==="$"?total*rate:total;
+  var isK=c0==="116",amt=isK?String(Math.round(khr)):usd.toFixed(2);
+  if(!c0||!(Number(amt)>0))return null;
+  var out=[];
+  f.forEach(function(x){if(x[0]==="54"||x[0]==="63")return;if(x[0]==="01")x=["01","12"];out.push(x);if(x[0]==="53")out.push(["54",amt])});
+  var s=out.map(function(x){return x[0]+(x[2]||String(x[1].length).padStart(2,"0"))+x[1]}).join("")+"6304";
+  s+=crc16(s);
+  var q=qrcode(0,"M");q.addData(s);q.make();
+  return{url:q.createDataURL(6,4),label:isK?Number(amt).toLocaleString("en-US")+" ៛":"$"+amt}
+ }catch(err){return null}}
+function readQR(file,cb){if(typeof jsQR==="undefined"){cb(null);return}var r=new FileReader();r.onload=function(){var i=new Image();i.onload=function(){var k=Math.min(1,1100/Math.max(i.width,i.height)),c=document.createElement("canvas");c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);var x=c.getContext("2d");x.drawImage(i,0,0,c.width,c.height);var d=x.getImageData(0,0,c.width,c.height),q=jsQR(d.data,d.width,d.height);cb(q?q.data:null)};i.onerror=function(){cb(null)};i.src=r.result};r.readAsDataURL(file)}
+function emvStatus(){var e=$("#es");if(!e)return;var v=$("#s6").value.trim();e.textContent=v&&tlv(v)?"✓ QR ជាមួយចំនួនទឹកប្រាក់ស្វ័យប្រវត្តិត្រូវបានបើក។":"QR ស្វ័យប្រវត្តិបិទ៖ អតិថិជនត្រូវវាយចំនួនទឹកប្រាក់ដោយដៃ។ ផ្ទុកឡើងរូប QR ច្បាស់ៗ ឬបិទភ្ជាប់ខ្សែអក្សរ KHQR។"}
+/* ---------- រូបវិក្កយប័ណ្ណ + QR ---------- */
+function invoiceImage(o,qr){
+ var cu=o.cur||S.shop.cur,n=o.items.length,W=720,P=36,F='"Kantumruy Pro","Noto Sans Khmer",sans-serif';
+ var fm=function(v){return cu==="៛"?Math.round(Number(v)).toLocaleString("en-US")+" ៛":"$"+Number(v).toFixed(2)};
+ var ld=function(src){return new Promise(function(res){if(!src)return res(null);var i=new Image();i.onload=function(){res(i)};i.onerror=function(){res(null)};i.src=src})};
+ var fp=(document.fonts&&document.fonts.load)?Promise.race([document.fonts.load('700 20px "Kantumruy Pro"'),new Promise(function(r){setTimeout(r,1500)})]).catch(function(){}):Promise.resolve();
+ return Promise.all([ld(qr&&qr.url),fp]).then(function(a){
+  var qi=a[0],H=qi?812+n*40:380+n*40,c=document.createElement("canvas");c.width=W;c.height=H;
+  var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,W,H);x.textBaseline="top";x.imageSmoothingEnabled=false;
+  var T=function(s,px,py,sz,wt,al,mw,col){x.fillStyle=col||"#111";x.font=(wt||400)+" "+sz+"px "+F;x.textAlign=al||"left";s=String(s);if(mw&&x.measureText(s).width>mw){while(s.length>1&&x.measureText(s+"…").width>mw)s=s.slice(0,-1);s+="…"}x.fillText(s,px,py)};
+  var L=function(py){x.fillStyle="#bbb";x.fillRect(P,py,W-2*P,1)};
+  T(S.shop.name,P,34,30,700,"left",W-2*P);
+  T("វិក្កយប័ណ្ណ"+(o.draft?" (ព្រាង)":""),P,84,22,700,"left",0,"#0f6b5c");
+  T(o.draft?new Date().toLocaleString("en-GB"):"លេខ "+o.id+" · "+o.at,P,120,18,400,"left",W-2*P,"#555");
+  if(o.name){T(o.name+" · "+o.tel,P,148,18,400,"left",W-2*P);T(o.addr,P,174,18,400,"left",W-2*P,"#555")}
+  L(212);T("ទំនិញ",P,224,18,700);T("ចំនួន",490,224,18,700,"right");T("សរុប",W-P,224,18,700,"right");
+  o.items.forEach(function(i,k){var py=262+k*40;T(i.n,P,py,19,400,"left",390);T("× "+i.q,490,py,19,400,"right");T(fm(i.p*i.q),W-P,py,19,400,"right")});
+  var y2=268+n*40;L(y2);T("សរុប",P,y2+14,26,700);T(fm(o.total),W-P,y2+14,26,700,"right",0,"#0f6b5c");
+  T(o.draft?"ការទូទាត់៖ មិនទាន់ទូទាត់":"ការទូទាត់៖ QR របស់អ្នកលក់",P,y2+60,18,400,"left",W-2*P,"#555");
+  if(qi){var y3=y2+110;T(qr.dyn?"ស្កេនដើម្បីបង់ "+qr.label:"ស្កេន ហើយវាយចំនួន "+qr.label,W/2,y3,22,700,"center",W-2*P);x.drawImage(qi,W/2-180,y3+40,360,360)}
+  return new Promise(function(res){c.toBlob(function(b){res({url:c.toDataURL("image/png"),blob:b})},"image/png")})})}
+function saveBlob(name,blob){var fb=function(){var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove()};
+ if(window.claude&&claude.use)claude.use("downloads").then(function(d){if(d)d.save({filename:name,data:blob}).catch(function(){toast("រក្សាទុកមិនបាន")});else fb()},fb);else fb()}
+function showImg(o,withQR){
+ var el=document.createElement("div");el.className="ov";el.id="ov2";el.style.zIndex=40;
+ el.innerHTML='<div class="sheet"><p class="note">កំពុងបង្កើតរូបវិក្កយប័ណ្ណ...</p></div>';document.body.appendChild(el);
+ var close=function(){el.remove()};el.onclick=function(e){if(e.target===el)close()};
+ var qr=null;if(withQR){var dq=dynQR(o.total);if(dq)qr={url:dq.url,label:dq.label,dyn:1};else if(S.shop.qr)qr={url:S.shop.qr,label:(o.cur||S.shop.cur)==="៛"?Math.round(o.total).toLocaleString("en-US")+" ៛":"$"+Number(o.total).toFixed(2),dyn:0}}
+ invoiceImage(o,qr).then(function(r){
+  el.firstChild.innerHTML='<img alt="រូបវិក្កយប័ណ្ណ" src="'+r.url+'" style="width:100%;border-radius:8px;border:1px solid var(--ln)"><div class="note">'+(qr?(qr.dyn?'ចុចសង្កាត់លើរូប ហើយរក្សាទុក។ ប្រើកម្មវិធីធនាគារ (Bakong, ABA, ACLEDA...) ជ្រើសរើស «ស្កេនពីរូបភាព» ចំនួនទឹកប្រាក់នឹងលោតចេញដោយខ្លួនឯង។':'ចុចសង្កាត់លើរូប ហើយរក្សាទុក។ QR នេះមិនមានចំនួនទឹកប្រាក់ទេ សូមវាយចំនួនដោយដៃ។'):'ចុចសង្កាត់លើរូប ហើយរក្សាទុក ដើម្បីផ្ញើទៅអ្នកលក់។')+'</div><div class="ac2"><button class="btn" id="sv" hidden>ទាញយករូប</button><button class="btn p" id="cl">បិទ</button></div>';
+  var sv=el.querySelector("#sv");sv.onclick=function(){saveBlob("invoice-"+o.id+".png",r.blob)};
+  el.querySelector("#cl").onclick=close;
+  if(canPrint)sv.hidden=false;
+  if(window.claude&&claude.use)claude.use("downloads").then(function(d){if(d)sv.hidden=false},function(){})})}
+/* ---------- វិក្កយប័ណ្ណ និងទិន្នន័យ ---------- */
+var canPrint=!/claude|anthropic/i.test(location.hostname);
+function cartItems(){var r=[];S.products.forEach(function(x){if(cart[x.id])r.push({n:x.name,q:cart[x.id],p:x.price})});return r}
+function invoiceHtml(o){var cu=o.cur||S.shop.cur;
+ var fm=function(n){return cu==="៛"?Math.round(Number(n)).toLocaleString("en-US")+" ៛":"$"+Number(n).toFixed(2)};
+ var rows=o.items.map(function(i){return '<tr><td>'+esc(i.n)+'</td><td class="r">'+esc(i.q)+'</td><td class="r">'+fm(i.p)+'</td><td class="r">'+fm(i.p*i.q)+'</td></tr>'}).join("");
+ return '<div class="inv"><h3>វិក្កយប័ណ្ណ'+(o.draft?' (ព្រាង)':'')+'</h3><div>'+esc(S.shop.name)+(S.shop.tg?' · Telegram @'+esc(S.shop.tg.replace(/^@/,"")):'')+'</div>'+(o.draft?'':'<div>លេខវិក្កយប័ណ្ណ៖ <b>'+esc(o.id)+'</b> · '+esc(o.at)+'</div>')+(o.name?'<div>អតិថិជន៖ '+esc(o.name)+' · '+esc(o.tel)+'<br>'+esc(o.addr)+'</div>':'')+
+  '<table><thead><tr><th>ទំនិញ</th><th class="r">ចំនួន</th><th class="r">តម្លៃ</th><th class="r">សរុប</th></tr></thead><tbody>'+rows+'</tbody></table><div class="r gt">សរុប៖ '+fm(o.total)+'</div><div>ការទូទាត់៖ QR របស់អ្នកលក់'+(o.draft?' (មិនទាន់ទូទាត់)':'')+'</div></div>'}
+function invoiceDoc(o){return '<!doctype html><html lang="km"><head><meta charset="utf-8"><title>វិក្កយប័ណ្ណ '+esc(o.id)+'</title><style>body{font:15px/1.7 "Kantumruy Pro","Noto Sans Khmer",sans-serif;max-width:640px;margin:24px auto;padding:0 16px;color:#000}table{width:100%;border-collapse:collapse;margin:10px 0}th,td{padding:6px 4px;border-bottom:1px solid #999;text-align:left}.r{text-align:right}.gt{font-weight:700;font-size:17px}h3{margin:0}@media print{.np{display:none}}</style></head><body>'+invoiceHtml(o)+'<p class="np"><button onclick="print()">បោះពុម្ព</button></p></body></html>'}
+function saveText(name,text){var fb=function(){var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type:"text/plain"}));a.download=name;document.body.appendChild(a);a.click();a.remove()};
+ if(window.claude&&claude.use)claude.use("downloads").then(function(d){if(d)d.save({filename:name,data:text}).catch(function(){toast("រក្សាទុកមិនបាន")});else fb()},fb);else fb()}
+function addActions(el,o){if(!el)return;var ib=document.createElement("button");ib.className="btn";ib.textContent="រូបវិក្កយប័ណ្ណ (រូបភាព)";ib.onclick=function(){showImg(o,false)};el.appendChild(ib);
+ if(canPrint){var b=document.createElement("button");b.className="btn";b.textContent="បោះពុម្ពវិក្កយប័ណ្ណ";b.onclick=function(){window.print()};el.appendChild(b)}
+ if(window.claude&&claude.use)claude.use("downloads").then(function(d){if(!d)return;var b=document.createElement("button");b.className="btn";b.textContent="ទាញយកវិក្កយប័ណ្ណ";b.onclick=function(){saveText("invoice-"+o.id+".html",invoiceDoc(o))};el.appendChild(b)},function(){})}
+function showInv(id){var o=S.orders.filter(function(x){return x.id===id})[0];if(!o)return;modal(invoiceHtml(o)+(/^data:image\//.test(o.proof||"")?'<p class="noprint">រូបភ្ជាប់ការទូទាត់៖</p><img class="noprint" alt="" src="'+o.proof+'" style="max-width:100%;border-radius:8px">':'')+'<div class="ac2 noprint" id="ex" style="margin-top:10px"></div><p class="noprint" style="text-align:center"><button class="btn" id="xx">បិទ</button></p>');addActions($("#ex"),o);$("#xx").onclick=closeM}
+function bindData(){
+ var u=0;try{u=(localStorage.getItem("shop-v1")||"").length}catch(e){}
+ $("#du").textContent="ទិន្នន័យក្នុងកម្មវិធីរុករកនេះ៖ "+S.products.length+" ទំនិញ · "+S.orders.length+" ការបញ្ជាទិញ · ប្រហែល "+Math.round(u/1024)+" KB (ដែនកំណត់ប្រហែល ៥,០០០ KB)។";
+ var dump=function(){return JSON.stringify({shop:S.shop,products:S.products,orders:S.orders})};
+ $("#bx").onclick=function(){saveText("shop-backup-"+new Date().toISOString().slice(0,10)+".json",dump())};
+ $("#bc").onclick=function(){try{navigator.clipboard.writeText(dump()).then(function(){toast("បានចម្លងទិន្នន័យ")},function(){toast("ចម្លងមិនបាន")})}catch(e){toast("ចម្លងមិនបាន")}};
+ $("#bi").onchange=function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var j=JSON.parse(r.result);if(!j||!Array.isArray(j.products)||!Array.isArray(j.orders)||!j.shop||typeof j.shop!=="object")throw 0;
+  var img=function(s){return /^data:image\//.test(s||"")?s:""};
+  var pr=j.products.map(function(p){return{id:+p.id||Date.now(),name:String(p.name||""),price:Number(p.price)||0,img:img(p.img)}});
+  var od=j.orders.map(function(o){return{id:String(o.id).replace(/[^A-Za-z0-9]/g,""),at:String(o.at||""),st:String(o.st||"new"),name:String(o.name||""),tel:String(o.tel||""),addr:String(o.addr||""),total:Number(o.total)||0,cur:o.cur==="៛"?"៛":"$",proof:img(o.proof),items:(Array.isArray(o.items)?o.items:[]).map(function(i){return{n:String(i.n||""),q:Number(i.q)||0,p:Number(i.p)||0}})}});
+  var sh=Object.assign({},S.shop,j.shop);sh.qr=img(sh.qr);sh.ship=(Array.isArray(sh.ship)?sh.ship:[]).map(function(s){return{name:String(s.name||""),fee:Number(s.fee)||0}});sh.free=Number(sh.free)||0;
+  S.shop=sh;S.products=pr;S.orders=od;save();toast("បានស្តារទិន្នន័យ");render()}catch(x){$("#be").textContent="ឯកសារនេះមិនមែនជាការបម្រុងទុករបស់ហាងទេ។"}};r.readAsText(f)}}
+function shipInfo(sub){var o=S.shop.ship||[];if(!o.length)return{fee:0,item:null};var op=o[Math.min(shipIdx,o.length-1)],fr=S.shop.free>0&&sub>=S.shop.free&&op.fee>0,fee=fr?0:op.fee;return{fee:fee,item:{n:"ថ្លៃដឹកជញ្ជូន៖ "+op.name+(fr?" (ឥតគិតថ្លៃ)":""),q:1,p:fee}}}
+function shipSel(sub){var o=S.shop.ship||[];if(!o.length)return"";var h='<label for="sp">វិធីដឹកជញ្ជូន</label><select id="sp">'+o.map(function(x,i){return '<option value="'+i+'"'+(i===Math.min(shipIdx,o.length-1)?' selected':'')+'>'+esc(x.name)+' · '+money(x.fee)+'</option>'}).join("")+'</select>';if(S.shop.free>0)h+='<div class="note">ទិញលើស '+money(S.shop.free)+' ឥតគិតថ្លៃដឹកជញ្ជូន។</div>';return h}
+/* ---------- Seller / Admin ---------- */
+var ST=[["new","ថ្មី"],["ok","បានបញ្ជាក់ការទូទាត់"],["ship","បានដឹកជញ្ជូន"],["x","បោះបង់"]];
+function H(u,p){var s="shop:"+u+":"+p;if(window.crypto&&crypto.subtle&&window.TextEncoder){return crypto.subtle.digest("SHA-256",new TextEncoder().encode(s)).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("")})}return Promise.resolve(btoa(unescape(encodeURIComponent(s))))}
+function adminsHtml(){var own=me.role==="owner";
+ var h=(own?'<section><h2>ទិន្នន័យ និងការបម្រុងទុក</h2><p class="note" id="du"></p><div class="ac2"><button class="btn" id="bx">ទាញយកការបម្រុងទុក (JSON)</button><button class="btn" id="bc">ចម្លងទិន្នន័យ</button></div><label for="bi">ស្តារទិន្នន័យ៖ ជ្រើសរើសឯកសារ JSON</label><input id="bi" type="file" accept=".json,application/json"><div class="err" id="be"></div></section>':'')+'<section><h2>គណនីអ្នកគ្រប់គ្រង</h2>';
+ if(own){S.admins.forEach(function(a){h+='<div class="row"><div><b>'+esc(a.u)+'</b><br><small>'+(a.role==="owner"?"ម្ចាស់ហាង (គ្រប់សិទ្ធិ)":"បុគ្គលិក (ទំនិញ និងការបញ្ជាទិញ)")+'</small></div>'+(a.u===me.u?'<small>គណនីរបស់អ្នក</small>':'<button class="btn d" data-ad="'+esc(a.u)+'">លុប</button>')+'</div>'});
+  h+='<h2 style="margin-top:18px">បន្ថែមអ្នកគ្រប់គ្រង</h2><label for="u1">ឈ្មោះអ្នកប្រើ</label><input id="u1" autocapitalize="off"><label for="u2">លេខសម្ងាត់</label><input id="u2" type="password"><label for="u3">សិទ្ធិ</label><select id="u3"><option value="staff">បុគ្គលិក (ទំនិញ និងការបញ្ជាទិញ)</option><option value="owner">ម្ចាស់ហាង (គ្រប់សិទ្ធិ)</option></select><div class="err" id="ue"></div><button class="btn p" id="ua">បន្ថែមអ្នកគ្រប់គ្រង</button>'}
+ h+='<h2 style="margin-top:18px">ប្តូរលេខសម្ងាត់របស់ខ្ញុំ</h2><label for="w1">លេខសម្ងាត់ថ្មី</label><input id="w1" type="password"><div class="err" id="we"></div><button class="btn" id="wp">ប្តូរលេខសម្ងាត់</button></section>';return h}
+function bindAdmins(){
+ if(me.role==="owner"){bindData();$("#ua").onclick=function(){var u=$("#u1").value.trim().toLowerCase(),p=$("#u2").value,r=$("#u3").value;
+  if(!/^[a-z0-9_.-]{3,20}$/.test(u)){$("#ue").textContent="ឈ្មោះអ្នកប្រើត្រូវមាន ៣-២០ តួ (a-z, 0-9, _ . -)។";return}
+  if(p.length<4){$("#ue").textContent="លេខសម្ងាត់ត្រូវមានយ៉ាងតិច ៤ តួ។";return}
+  if(S.admins.some(function(a){return a.u===u})){$("#ue").textContent="ឈ្មោះអ្នកប្រើនេះមានរួចហើយ។";return}
+  H(u,p).then(function(h){S.admins.push({u:u,h:h,role:r});save();toast("បានបន្ថែមអ្នកគ្រប់គ្រង");render()})}}
+ $("#wp").onclick=function(){var p=$("#w1").value;if(p.length<4){$("#we").textContent="លេខសម្ងាត់ត្រូវមានយ៉ាងតិច ៤ តួ។";return}
+  H(me.u,p).then(function(h){me.h=h;save();$("#w1").value="";toast("បានប្តូរលេខសម្ងាត់")})}}
+function renderAdmin(){
+ if(!authed){
+  $("#app").innerHTML='<div class="admin"><section style="max-width:360px;margin:30px auto"><h2>ចូលជាអ្នកគ្រប់គ្រង</h2><label for="lu">ឈ្មោះអ្នកប្រើ (លំនាំដើម admin)</label><input id="lu" autocapitalize="off" autocomplete="username"><label for="pin">លេខសម្ងាត់ (លំនាំដើម 1234)</label><input id="pin" type="password" autocomplete="current-password"><div class="err" id="pe"></div><button class="btn p" id="pl">ចូល</button></section></div>';
+  var f=function(){var u=$("#lu").value.trim().toLowerCase();H(u,$("#pin").value).then(function(h){var a=S.admins.filter(function(x){return x.u===u&&x.h===h})[0];if(a){me=a;authed=true;render()}else $("#pe").textContent="ឈ្មោះអ្នកប្រើ ឬលេខសម្ងាត់មិនត្រឹមត្រូវ។"})};
+  $("#pl").onclick=f;$("#pin").onkeydown=function(e){if(e.key==="Enter")f()};return}
+ var own=me.role==="owner";var h='<div class="admin"><p class="note">ចូលជា <b>'+esc(me.u)+'</b> ('+(own?"ម្ចាស់ហាង":"បុគ្គលិក")+') <button class="btn" id="lo">ចាកចេញ</button></p>'+(own?'<section><h2>ព័ត៌មានហាង</h2>'+
+ '<label for="s1">ឈ្មោះហាង</label><input id="s1" value="'+esc(S.shop.name)+'">'+
+ '<label for="s2">Telegram របស់អ្នកលក់ (ឧ. myshop)</label><input id="s2" value="'+esc(S.shop.tg)+'">'+
+ '<div class="ac2"><div><label for="s3">រូបិយប័ណ្ណ</label><select id="s3"><option value="$"'+(S.shop.cur==="$"?" selected":"")+'>ដុល្លារ ($)</option><option value="៛"'+(S.shop.cur==="៛"?" selected":"")+'>រៀល (៛)</option></select></div></div>'+
+ '<label for="s5">រូប QR ទទួលប្រាក់របស់អ្នក (រូបថតអេក្រង់ពីកម្មវិធីធនាគារ)</label><input id="s5" type="file" accept="image/*">'+
+ (S.shop.qr?'<img class="qr" alt="QR បច្ចុប្បន្ន" src="'+S.shop.qr+'" style="width:160px">':'<div class="note">មិនទាន់មាន QR ទេ។</div>')+
+ '<div class="note" id="es"></div><label for="s6">ខ្សែអក្សរ KHQR (ទាញយកពីរូប QR ដោយស្វ័យប្រវត្តិ ឬបិទភ្ជាប់ដោយដៃ)</label><input id="s6" value="'+esc(S.shop.emv||"")+'"><label for="s7">អត្រាប្តូរប្រាក់ (រៀល ក្នុង ១ ដុល្លារ)</label><input id="s7" inputmode="numeric" value="'+esc(S.shop.rate||4100)+'"><label for="s8">ជម្រើសដឹកជញ្ជូន (មួយបន្ទាត់ម្តង៖ ឈ្មោះ=ថ្លៃ ក្នុងរូបិយប័ណ្ណហាង)</label><textarea id="s8" rows="4" placeholder="ភ្នំពេញ=1.5&#10;ខេត្ត=3&#10;មកយកផ្ទាល់=0">'+esc((S.shop.ship||[]).map(function(o){return o.name+"="+o.fee}).join("\n"))+'</textarea><label for="s9">ដឹកជញ្ជូនឥតគិតថ្លៃពេលទិញលើស (0 = មិនមាន)</label><input id="s9" inputmode="decimal" value="'+esc(S.shop.free||0)+'"><button class="btn p" id="ss">រក្សាទុកព័ត៌មានហាង</button></section>':'')+
+ '<section><h2>ទំនិញ</h2>';
+ S.products.forEach(function(p){h+='<div class="row"><div class="q">'+(p.img?'<img class="thumb" alt="" src="'+p.img+'">':'<div class="thumb ph" style="font-size:20px">'+esc(p.name.charAt(0))+'</div>')+'<span>'+esc(p.name)+'<br><small>'+money(p.price)+'</small></span></div><button class="btn d" data-del="'+p.id+'">លុប</button></div>'});
+ h+='<h2 style="margin-top:18px">បន្ថែមទំនិញថ្មី</h2><label for="n1">ឈ្មោះទំនិញ</label><input id="n1"><label for="n2">តម្លៃ</label><input id="n2" inputmode="decimal"><label for="n3">រូបទំនិញ (មិនបង្ខំ)</label><input id="n3" type="file" accept="image/*"><div class="err" id="ne"></div><button class="btn p" id="na">បន្ថែមទំនិញ</button></section>'+
+ '<section><h2>ការបញ្ជាទិញ ('+S.orders.length+')</h2>';
+ if(!S.orders.length)h+='<p>មិនទាន់មានការបញ្ជាទិញទេ។</p>';
+ S.orders.forEach(function(o){h+='<div class="row"><div><b>#'+o.id+'</b> · '+esc(o.name)+' · '+esc(o.tel)+'<br><small>'+esc(o.at)+' · '+o.items.map(function(i){return esc(i.n)+'×'+i.q}).join(", ")+'<br>'+esc(o.addr)+'</small></div><div style="text-align:right"><b>'+money(o.total)+'</b><br><select data-st="'+o.id+'" aria-label="ស្ថានភាព" style="width:auto;margin-top:4px">'+ST.map(function(s){return '<option value="'+s[0]+'"'+((o.st||"new")===s[0]?" selected":"")+'>'+s[1]+'</option>'}).join("")+'</select><br><button class="btn" data-inv="'+esc(o.id)+'" style="margin-top:4px">វិក្កយប័ណ្ណ</button></div></div>'});
+ h+='<p class="note">ទិន្នន័យត្រូវបានរក្សាទុកក្នុងកម្មវិធីរុករកនេះ។ សូមបើកទំព័រនេះក្នុងឧបករណ៍របស់អ្នកលក់ ដើម្បីមើលការបញ្ជាទិញ។ អតិថិជនក៏ផ្ញើការបញ្ជាទិញមកអ្នកតាម Telegram ដែរ។</p></section>';
+ h+=adminsHtml()+'</div>';
+ $("#app").innerHTML=h;
+ bindAdmins();var qrData=null,pimg="";
+ if(own)$("#s5").onchange=function(e){var f=e.target.files[0];if(!f)return;resize(f,700,"image/png",function(d){S.shop.qr=d;qrData=d});readQR(f,function(t){if(t&&/^000201/.test(t)&&tlv(t)){$("#s6").value=t;toast("បានអាន KHQR ពីរូបហើយ (ចុចរក្សាទុក)")}else toast("មិនអាចអានកូដពីរូបនេះបានទេ។ ប្រើរូប QR ច្បាស់ៗ ឬបិទភ្ជាប់ KHQR ដោយដៃ។");emvStatus()})};
+ if(own){$("#s6").oninput=emvStatus;emvStatus()}
+ $("#n3").onchange=function(e){var f=e.target.files[0];if(f)resize(f,500,"image/jpeg",function(d){pimg=d})};
+ if(own)$("#ss").onclick=function(){S.shop.name=$("#s1").value.trim()||"ហាងរបស់ខ្ញុំ";S.shop.tg=$("#s2").value.trim();S.shop.cur=$("#s3").value;S.shop.emv=$("#s6").value.trim();S.shop.rate=parseFloat($("#s7").value)||4100;S.shop.free=parseFloat($("#s9").value)||0;S.shop.ship=$("#s8").value.split("\n").map(function(l){var p=l.split("="),f=parseFloat(p[p.length-1]);return p.length>1&&p[0].trim()&&f>=0?{name:p.slice(0,-1).join("=").trim(),fee:f}:null}).filter(Boolean);save();toast("បានរក្សាទុក");render()};
+ $("#na").onclick=function(){var n=$("#n1").value.trim(),pr=parseFloat($("#n2").value);if(!n||!(pr>=0)){$("#ne").textContent="សូមបញ្ចូលឈ្មោះ និងតម្លៃជាលេខ។";return}
+  S.products.push({id:Date.now(),name:n,price:pr,img:pimg});save();toast("បានបន្ថែមទំនិញ");render()};
+ $("#app").onchange=function(e){var s=e.target.closest("[data-st]");if(!s)return;S.orders.forEach(function(o){if(o.id===s.dataset.st)o.st=s.value});save();toast("បានប្តូរស្ថានភាព")};
+ $("#app").onclick=function(e){var iv=e.target.closest("[data-inv]");if(iv){showInv(iv.dataset.inv);return}var ad=e.target.closest("[data-ad]");if(ad){S.admins=S.admins.filter(function(a){return a.u!==ad.dataset.ad});save();render();return}if(e.target.closest("#lo")){authed=false;me=null;render();return}var b=e.target.closest("[data-del]");if(!b)return;var id=+b.dataset.del;S.products=S.products.filter(function(p){return p.id!==id});delete cart[id];save();render()};
+}
+$("#cu").onclick=function(){disp=((disp||S.shop.cur)==="$")?"៛":"$";render()};
+$("#ab").onclick=function(){admin=!admin;if(!admin){authed=false;me=null}closeM();render()};
+(S.admins?Promise.resolve():H("admin",S.shop.pin||"1234").then(function(h){S.admins=[{u:"admin",h:h,role:"owner"}];save()})).then(render);
+</script>
+</body>
+</html>
